@@ -1,0 +1,5 @@
+/node_modules
+/.venv
+/source/audios/*
+!/source/audios/08_Techno_Viking_Tight_Kick_kick_BANDLAB.wav
+package-lock.json

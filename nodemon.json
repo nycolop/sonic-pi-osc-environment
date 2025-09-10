@@ -1,0 +1,5 @@
+{
+  "watch": ["."],
+  "ext": "*",
+  "exec": "rufo ./source/live_coding/live_coding.rb && node ./source/config/loader.js"
+}
